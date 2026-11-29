@@ -4,10 +4,10 @@ description: A Helm chart for Meerkat CRM - a personal CRM for managing contacts
 type: application
 version: 0.4.0
 appVersion: "1.8.0"
-home: https://github.com/fbuchner/meerkat-crm
-icon: https://github.com/fbuchner/meerkat-crm/raw/main/docs/assets/meerkat-crm-logo.svg
+home: https://github.com/meerkatcrm/meerkat-crm
+icon: https://raw.githubusercontent.com/meerkatcrm/meerkat-crm/main/docs/assets/meerkat-crm-logo.svg
 sources:
-  - https://github.com/fbuchner/meerkat-crm
+  - https://github.com/meerkatcrm/meerkat-crm
 keywords:
   - meerkat-crm
   - crm

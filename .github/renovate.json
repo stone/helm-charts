@@ -101,7 +101,7 @@
       "matchStrings": [
         "appVersion:\\s+[\"']?(?<currentValue>[^\"'\\s]+)[\"']?"
       ],
-      "depNameTemplate": "ghcr.io/fbuchner/meerkat-crm",
+      "depNameTemplate": "ghcr.io/meerkatcrm/meerkat-crm",
       "datasourceTemplate": "docker",
       "versioningTemplate": "semver"
     }

@@ -2,7 +2,7 @@
 replicaCount: 1
 
 image:
-  repository: ghcr.io/fbuchner/meerkat-crm
+  repository: ghcr.io/meerkatcrm/meerkat-crm
   pullPolicy: IfNotPresent
   # Overrides the image tag whose default is the chart appVersion.
   tag: ""
@@ -118,7 +118,7 @@ affinity: {}
 
 # Application environment variables
 # For all available configuration options, see: 
-# https://github.com/fbuchner/meerkat-crm/blob/main/.env.example
+# https://github.com/meerkatcrm/meerkat-crm/blob/main/.env.example
 env:
   - name: JWT_SECRET_KEY
     value: "change-me-in-production-minimum-32-characters"

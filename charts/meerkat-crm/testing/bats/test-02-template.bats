@@ -22,12 +22,12 @@ load '_config_setup'
     local appVersion
     appVersion=$(yq '.appVersion' Chart.yaml | tr -d '"')
     image=$(helm template ${RELEASE_NAME} . | yq 'select(.kind == "Deployment") | .spec.template.spec.containers[0].image' | tr -d '"')
-    [ "$image" = "ghcr.io/fbuchner/meerkat-crm:${appVersion}" ]
+    [ "$image" = "ghcr.io/meerkatcrm/meerkat-crm:${appVersion}" ]
 }
 
 @test "Deployment sets custom image tag" {
     image=$(helm template ${RELEASE_NAME} . --set image.tag=1.0.0 | yq 'select(.kind == "Deployment") | .spec.template.spec.containers[0].image' | tr -d '"')
-    [ "$image" = "ghcr.io/fbuchner/meerkat-crm:1.0.0" ]
+    [ "$image" = "ghcr.io/meerkatcrm/meerkat-crm:1.0.0" ]
 }
 
 @test "Deployment has default replica count of 1" {

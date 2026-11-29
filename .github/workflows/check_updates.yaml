@@ -19,7 +19,7 @@ jobs:
           - chart: its-mytabs
             repo: louislam/its-mytabs
           - chart: meerkat-crm
-            repo: fbuchner/meerkat-crm
+            repo: meerkatcrm/meerkat-crm
 
     steps:
       - name: Checkout code

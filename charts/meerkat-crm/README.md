@@ -4,11 +4,11 @@
 
 A Helm chart for Meerkat CRM - a personal CRM for managing contacts, relationships, and communications
 
-**Homepage:** <https://github.com/fbuchner/meerkat-crm>
+**Homepage:** <https://github.com/meerkatcrm/meerkat-crm>
 
 ## Source Code
 
-* <https://github.com/fbuchner/meerkat-crm>
+* <https://github.com/meerkatcrm/meerkat-crm>
 
 ## Values
 
@@ -27,7 +27,7 @@ A Helm chart for Meerkat CRM - a personal CRM for managing contacts, relationshi
 | fullnameOverride | string | `""` |  |
 | httpRoute | object | `{"annotations":{},"enabled":false,"hostnames":["chart-example.local"],"parentRefs":[{"name":"gateway","sectionName":"http"}],"rules":[{"matches":[{"path":{"type":"PathPrefix","value":"/"}}]}]}` | Expose the service via gateway-api HTTPRoute |
 | image.pullPolicy | string | `"IfNotPresent"` |  |
-| image.repository | string | `"ghcr.io/fbuchner/meerkat-crm"` |  |
+| image.repository | string | `"ghcr.io/meerkatcrm/meerkat-crm"` |  |
 | image.tag | string | `""` |  |
 | imagePullSecrets | list | `[]` |  |
 | ingress.annotations | object | `{}` |  |

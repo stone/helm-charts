@@ -21,7 +21,7 @@ load '_config_setup'
 @test "Container is using correct image" {
     run bash -c "kubectl get deployment -n ${NAMESPACE} ${RELEASE_NAME}-meerkat-crm -o jsonpath='{.spec.template.spec.containers[0].image}'"
     [ "$status" -eq 0 ]
-    [[ "$output" =~ "ghcr.io/fbuchner/meerkat-crm" ]]
+    [[ "$output" =~ "ghcr.io/meerkatcrm/meerkat-crm" ]]
 }
 
 @test "Container port is 8080" {
