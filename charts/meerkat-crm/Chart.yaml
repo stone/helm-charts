@@ -2,7 +2,7 @@ apiVersion: v2
 name: meerkat-crm
 description: A Helm chart for Meerkat CRM - a personal CRM for managing contacts, relationships, and communications
 type: application
-version: 0.4.0
+version: 0.4.1
 appVersion: "1.8.0"
 home: https://github.com/meerkatcrm/meerkat-crm
 icon: https://raw.githubusercontent.com/meerkatcrm/meerkat-crm/main/docs/assets/meerkat-crm-logo.svg
