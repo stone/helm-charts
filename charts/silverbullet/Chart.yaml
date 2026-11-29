@@ -2,7 +2,7 @@ apiVersion: v2
 name: silverbullet
 description: A Helm chart for SilverBullet - a modern, self-contained note-taking and personal knowledge management system
 type: application
-version: 1.0.1
+version: 1.0.2
 appVersion: "3.0.1"
 home: https://silverbullet.md
 sources:
