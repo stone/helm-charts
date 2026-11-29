@@ -186,6 +186,27 @@ entries:
     version: 0.2.1
   silverbullet:
   - apiVersion: v2
+    appVersion: 3.0.1
+    created: "2026-11-29T13:16:54.114448399Z"
+    description: A Helm chart for SilverBullet - a modern, self-contained note-taking
+      and personal knowledge management system
+    digest: 5a2d8a2398e0552fa6fb08df04caca8f13fa2f4fd35e1028d004831d04f2aabd
+    home: https://silverbullet.md
+    icon: https://raw.githubusercontent.com/silverbulletmd/silverbullet/refs/heads/main/client/images/favicon.svg
+    keywords:
+    - silverbullet
+    - notes
+    - wiki
+    - knowledge-management
+    - markdown
+    name: silverbullet
+    sources:
+    - https://github.com/silverbulletmd/silverbullet
+    type: application
+    urls:
+    - https://github.com/stone/helm-charts/releases/download/silverbullet-1.0.2/silverbullet-1.0.2.tgz
+    version: 1.0.2
+  - apiVersion: v2
     appVersion: 2.12.1
     created: "2026-10-13T15:43:06.579407233Z"
     description: A Helm chart for SilverBullet - a modern, self-contained note-taking
@@ -458,4 +479,4 @@ entries:
     urls:
     - https://github.com/stone/helm-charts/releases/download/silverbullet-0.2.0/silverbullet-0.2.0.tgz
     version: 0.2.0
-generated: "2026-11-29T13:13:17.49428352Z"
+generated: "2026-11-29T13:16:54.114535021Z"
